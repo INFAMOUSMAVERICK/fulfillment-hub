@@ -1,6 +1,6 @@
 # 📦 Fulfillment Hub
 
-### XY E-commerce Fulfillment Operations — Take-Home Project
+### XYZ E-commerce Fulfillment Operations — Take-Home Project
 
 A lightweight Streamlit application designed to help a growing e-commerce business manage order fulfillment from **order receipt → inventory verification → picking → packing → staging → courier pickup**.
 
